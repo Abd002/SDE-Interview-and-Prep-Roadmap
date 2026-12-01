@@ -79,6 +79,8 @@ osek-cpp/                         (pick your own name)
 - So this kernel is **C++ inside** (following MISRA C++:2023-style rules: no heap, exceptions or RTTI) with the **standard OSEK C API outside**: a thin `extern "C"` layer with the real names and types (`StatusType ActivateTask(TaskType)`, `E_OK`, `E_OS_LIMIT`, …), next to a typed C++ API.
 - Call it "an OSEK/VDX-style RTOS kernel in C++20 with AUTOSAR-OS-style memory protection". **Never "AUTOSAR-compliant"**: that needs the full specification and certified tooling.
 
+**How Trampoline is used (and not used):** your project runs on **your own kernel**, not on Trampoline. Trampoline is (1) the M0 board check (flash its `blink` example), (2) the reference you read when the OSEK specification is unclear, (3) the list of test scenarios to cover, (4) the baseline in the M5 comparison, and (5) a possible upstream contribution (per-task MPU isolation). It is **GPL-2.0**: read it and learn from it, but write your own code, or your MIT/Apache project would have to become GPL.
+
 **The key design rule:** `kernel/core` has **no hardware code**. It talks to the CPU only through a small `Port` concept (start first task, request a context switch, mask interrupts, program the MPU). That lets the same scheduler code run in **unit tests on the PC with sanitizers**, which is where most bugs get caught.
 
 **OSEK API to implement** (OSEK/VDX OS 2.2.3 names):
@@ -129,7 +131,7 @@ Each milestone ends with a commit tag, a README update and the interview questio
 - [ ] Counters and alarms (activate task, set event, callback); category-2 ISRs (button interrupt).
 - [ ] Hooks and `ErrorHook` with OSEK status codes (`E_OS_LIMIT`, `E_OS_ACCESS`, `E_OS_ID`, …).
 - [ ] The standard **OSEK C API** as a thin `extern "C"` layer over the C++ kernel (`TaskType`, `StatusType`, `ActivateTask`, `DeclareTask`-style macros), so plain C applications and Trampoline-style C test sequences run unchanged.
-- [ ] Host unit tests for every service; port some sequences from Trampoline's `tests/functional`.
+- [ ] Host unit tests for every service. Use Trampoline's `tests/functional` only as a **list of scenarios to cover**, and write each test yourself from the OSEK specification (Trampoline is GPL-2.0: copying its code or tests would make your project GPL).
 - **Interview prep:** priority inversion and how the priority ceiling prevents it and deadlock; basic vs extended tasks; why OSEK is static.
 
 ### M3 — Memory protection and system calls (weeks 7–9)
