@@ -26,7 +26,7 @@ Checked against the real projects and tools, not from memory:
 | An Ed25519 library small enough for the board | ✅ Monocypher: `crypto_ed25519_check()` in `src/optional/monocypher-ed25519.h`; dual-licensed (CC0 or BSD-2-Clause) |
 | The board can run in an emulator in CI | ✅ Renode ships `platforms/boards/stm32f4_discovery-kit.repl` (Cortex-M CPU + NVIC) |
 | C++23 host features work on GCC 13 | ✅ `std::expected`, `std::format`, ranges and coroutines compiled and ran with AddressSanitizer + UBSan |
-| The modern C++ feature list builds for Cortex-M4F with `-fno-exceptions -fno-rtti` | See §11 (toolchain check) |
+| The modern C++ feature list builds for Cortex-M4F with `-fno-exceptions -fno-rtti` | ✅ No errors or warnings, no hidden library calls, bad configurations rejected at compile time, lock-free atomics (§11) |
 
 ---
 
@@ -297,6 +297,22 @@ Yes, QML is a good fit: it makes the kernel **visible**, which matters for demos
 
 ---
 
-## 11. Toolchain check
+## 11. Toolchain check (1 Dec 2026)
 
-The feature test (every modern C++ feature from §7 that runs on the board, compiled for Cortex-M4F with `-fno-exceptions -fno-rtti`) is recorded here once it has been built. Results are filled in below.
+The test program [Flagship-Embedded-OS-feature-check.cpp](Flagship-Embedded-OS-feature-check.cpp) uses every modern C++ feature from §7 that runs on the board: concepts, `consteval` configuration checks, `constinit`, variadic templates and fold expressions, CRTP drivers, RAII guards with deleted copies, `std::atomic`, `std::expected`, `std::span`, `std::optional`, `std::variant`, `std::bit_cast`, `std::byteswap`, `std::chrono` literals, user-defined literals, `<=>`, designated initializers, `alignas` power-of-two stacks as `inline static` template members.
+
+**Built with** `arm-none-eabi-g++` 13.2.1 (Ubuntu 24.04 package), `-std=c++23 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Os -fno-exceptions -fno-rtti -fno-threadsafe-statics -Wall -Wextra`:
+
+| Check | Result |
+|---|---|
+| Compiles for Cortex-M4F | ✅ no errors, **no warnings** |
+| Size | 134 bytes of code, 24 of data, 4 of BSS |
+| Hidden library calls (`arm-none-eabi-nm -u`) | ✅ **none**: no exception, RTTI, atomics or `__cxa_guard` support needed |
+| Bad configuration rejected at compile time | ✅ two tasks with the same priority → `static assertion failed: two tasks share a priority`; a 1000-byte stack → `MPU regions must be a power of two` |
+| `std::atomic` exchange | ✅ lock-free: compiles to `LDREX`/`STREX` with `DMB` barriers |
+| PC side (GCC 13.2, C++23) | ✅ `std::expected`, `std::format`, ranges and coroutines compile and run under AddressSanitizer + UBSan |
+
+**Not checked here (do these on your machine in M0):**
+- **Linking a full image.** The ARM `libstdc++` package is 463 MB and couldn't be downloaded in this environment. Install the full toolchain on CachyOS (§5 M0) and link the blink program.
+- **MPU fault emulation.** Run one unprivileged write into a protected region in Renode, or in QEMU's `netduinoplus2` machine (STM32F405, the same Cortex-M4 MPU), to confirm the emulator raises a MemManage fault before relying on it in CI.
+- **libFuzzer.** On Ubuntu it needs `libclang-rt-18-dev` (the compiler-rt runtime); on CachyOS it comes with `clang`.
