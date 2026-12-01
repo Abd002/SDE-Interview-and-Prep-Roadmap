@@ -28,7 +28,7 @@ Every fact comes from [../facts.md](../facts.md).
 | Analog Devices | FY27 Software Engineering Graduate Opportunities | [analog-devices/fy27-software-engineering-graduate/](analog-devices/fy27-software-engineering-graduate/README.md) | **Applied 25 Nov 2026** in Workday |
 | Applied Intuition | Founding Software Integration Engineer, Middle East | [applied-intuition/software-integration-engineer-middle-east/](applied-intuition/software-integration-engineer-middle-east/README.md) | **Applied 26 Nov 2026** |
 | BairesDev | Rust Engineer - Remote Work, REF#290362 | [bairesdev/rust-engineer/](bairesdev/rust-engineer/README.md) | **Applied 25 Nov 2026** via LinkedIn |
-| Bending Spoons | Graduate Software Engineer | [bending-spoons/graduate-software-engineer/](bending-spoons/graduate-software-engineer/README.md) | **Applied 25 Nov 2026** on jobs.bendingspoons.com |
+| Bending Spoons | Graduate Software Engineer | [bending-spoons/graduate-software-engineer/](bending-spoons/graduate-software-engineer/README.md) | **Rejected 30 Nov 2026** (applied 25 Nov) |
 | Canonical | Graduate Software Engineer, Open Source and Linux | [canonical/graduate-software-engineer/](canonical/graduate-software-engineer/README.md) | **Written interview submitted 22 Nov 2026** (invited 16 Nov by Alex Cendejas, the hiring l… |
 |  | Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels) | [canonical/next-gen-silicon/](canonical/next-gen-silicon/README.md) | **On hold** until the Graduate role is answered |
 | Cloudflare | Systems Engineer - Network Data Plane Software | [cloudflare/network-data-plane/](cloudflare/network-data-plane/README.md) | **Applied 25 Nov 2026** in Greenhouse (Systems Engineer, Network Data Plane Software, job … |
@@ -52,7 +52,7 @@ Every fact comes from [../facts.md](../facts.md).
 | Rerun | Software Engineer (Rust) | [rerun/software-engineer-rust/](rerun/software-engineer-rust/README.md) | **Rejected 27 Nov 2026** (applied 25 Nov) |
 | Revolut | Graduate Programme 2027: Software Engineer (Java) | [revolut/graduate-programme-2027-software-engineer-java/](revolut/graduate-programme-2027-software-engineer-java/README.md) | **Applied 26 Nov 2026** |
 | Schneider Electric | Systems Engineer | [schneider-electric/systems-engineer/](schneider-electric/systems-engineer/README.md) | **Applied 23 Nov 2026** via LinkedIn |
-| Sentry | Software Engineer, New Grad (2027) | [sentry/software-engineer-new-grad-2027/](sentry/software-engineer-new-grad-2027/README.md) | **Applied 25 Nov 2026** through Ashby |
+| Sentry | Software Engineer, New Grad (2027) | [sentry/software-engineer-new-grad-2027/](sentry/software-engineer-new-grad-2027/README.md) | **Rejected 1 Dec 2026** (applied 25 Nov) |
 | Siemens | Software Development Engineer | [siemens/eda-software-developer/](siemens/eda-software-developer/README.md) | **Ready, not sent** |
 |  | Software Engineer, Graph Lakehouse | [siemens/graph-lakehouse/](siemens/graph-lakehouse/README.md) | Not started |
 | talabat | Software Engineer I, Backend (DMarts Network Management) | [talabat/software-engineer-1-backend/](talabat/software-engineer-1-backend/README.md) | **Applied 26 Nov 2026** |

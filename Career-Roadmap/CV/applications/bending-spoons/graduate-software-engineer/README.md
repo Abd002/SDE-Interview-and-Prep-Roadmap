@@ -13,7 +13,7 @@
 | **Why it fits** | They hire on verifiable signals of ability. Yours: Codeforces Expert, 4-time ECPC finalist, 11 PRs merged upstream, and owning EKSON's software end to end |
 | **Watch out** | Very selective: if your CV passes, you get one or more hard online tests that can take several hours. Practise timed problem solving before you apply. If you're rejected, you must wait a year to reapply |
 | **Chance** | ★★ Your competitive-programming record is exactly what they screen for; the tests decide |
-| **Status** | **Applied 25 Nov 2026** on jobs.bendingspoons.com (with the cover letter). Next: online tests if the CV passes screening |
+| **Status** | **Rejected 30 Nov 2026** at CV screening (applied 25 Nov on jobs.bendingspoons.com; no tests sent). Their rule: wait at least a year before reapplying |
 
 ## 2. Files
 
