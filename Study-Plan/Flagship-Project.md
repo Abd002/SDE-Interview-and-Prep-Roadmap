@@ -1,5 +1,7 @@
 # Flagship Project — Raft KV Store in Rust
 
+> Part of [SecureFleet](Flagship-SecureFleet.md), the umbrella plan that joins the kernel, raftkv and a Linux gateway into one system, with a learning loop for every repo topic.
+
 **What:** a public, Raft-replicated, sharded key-value store in Rust, like a small etcd or TiKV. It has:
 
 - a gRPC API and a Go client;

@@ -1,5 +1,7 @@
 # Flagship Project 2 — An OSEK/VDX-Style RTOS Kernel in Modern C++ on the STM32F4 Discovery
 
+> Part of [SecureFleet](Flagship-SecureFleet.md), the umbrella plan that joins the kernel, raftkv and a Linux gateway into one system, with a learning loop for every repo topic.
+
 **What:** your own small real-time operating system kernel, written in **C++20/23**, that follows the **OSEK/VDX OS** standard (the base of AUTOSAR OS) and runs on your **STM32F4 Discovery** board. It adds what Trampoline's port for this chip doesn't have: **real memory protection between tasks** (unprivileged tasks, per-task MPU regions, a system-call gate). Phase 2 adds a **secure bootloader and secure update** on top, which becomes the rebuilt version of your graduation project. A **QML dashboard** on the PC shows the kernel live: a task timeline, CPU load, stack use, faults and updates.
 
 **Why:**
