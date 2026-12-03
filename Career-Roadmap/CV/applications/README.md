@@ -62,5 +62,5 @@ Every fact comes from [../facts.md](../facts.md).
 |  | Software Engineer - Integrator, POWER | [valeo/power-integrator/](valeo/power-integrator/README.md) | **Applied 23 Nov 2026** in Workday |
 |  | Software Engineer, POWER | [valeo/power-software-engineer/](valeo/power-software-engineer/README.md) | **Applied 23 Nov 2026** in Workday (Software Engineer, POWER) |
 |  | Software Engineer - Test Automation, POWER | [valeo/power-test-automation/](valeo/power-test-automation/README.md) | **Ready, not sent** |
-| Vodafone Egypt | Discover Graduate Program, IoT & Cloud Solutions 2027 | [vodafone/discover-graduate-iot-cloud/](vodafone/discover-graduate-iot-cloud/README.md) | **Invited to the SOVA assessment** (13 Nov 2026): numerical test + recorded competency int… |
+| Vodafone Egypt | Discover Graduate Program, IoT & Cloud Solutions 2027 | [vodafone/discover-graduate-iot-cloud/](vodafone/discover-graduate-iot-cloud/README.md) | **Rejected 3 Dec 2026** (applied 3 Nov; SOVA assessment invite 13 Nov) |
 | Zylo3D | Senior Embedded C++ / Qt Engineer | [zylo3d/senior-embedded-cpp-qt/](zylo3d/senior-embedded-cpp-qt/README.md) | **Ready, not sent** |

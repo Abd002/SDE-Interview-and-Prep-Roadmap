@@ -115,7 +115,7 @@ Checked on 3 Nov 2026 on each posting itself. Every one is in Egypt or remote an
 | 2 | **[noon](CV/applications/noon/sde1-backend/README.md)** | [Software Development Engineer 1 (Backend), CAKE graduate program](https://www.linkedin.com/jobs/view/4476171196) | Cairo | Entry level; fresh graduates; 4-week training | Backend SDE track with database and system design training; strong DSA matters (Codeforces Expert, ECPC finalist) | [noon copy](CV/applications/noon/sde1-backend/Abdelrahman-Khalifa-CV.pdf) | Not started |
 | 3 | **[Hitachi Rail](CV/applications/hitachi-rail/embedded-application-developer/README.md)** | [Embedded Application Developer](https://www.linkedin.com/jobs/view/4478918161) | Cairo | Entry level | C/C++ for safety-critical railway software (ETCS); RTOS and testing are pluses; training provided. Fits your embedded C, Zephyr and FreeRTOS work. Same team also hires a [Software Validation & Test Engineer](https://www.linkedin.com/jobs/view/4478903663) | [Hitachi Rail copy](CV/applications/hitachi-rail/embedded-application-developer/Abdelrahman-Khalifa-CV.pdf) | **Applied 5 Nov 2026** · [track](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/userHome) · follow up 26 Nov |
 | 4 | **Supabase** | [Software Engineer – Turso](https://jobs.ashbyhq.com/supabase/7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259) | Remote, global ("we hire globally") | No years stated; **stretch** | Rust database (SQLite rewrite, Postgres layer); wants database/kernel builders | [Systems-Rust](CV/cv-systems-rust.pdf) | Not started |
-| 5 | **[Vodafone Egypt](CV/applications/vodafone/discover-graduate-iot-cloud/README.md)** | [Discover Graduate Program, IoT & Cloud Solutions 2027](https://www.linkedin.com/jobs/view/4478987797) | Egypt | 12-month graduate program | IoT and M2M projects; open to 2025/2026 graduates. **Check:** for men, military service must have ended in 2024 or 2025. More business-facing than the others | [Vodafone copy](CV/applications/vodafone/discover-graduate-iot-cloud/Abdelrahman-Khalifa-CV.pdf) | **Applied 3 Nov 2026** · **invited to the SOVA assessment 13 Nov** (numerical test + recorded CBI, deadline 16 Nov 12:00; you're asking for an extension to 22 Nov) · [prep](CV/applications/vodafone/discover-graduate-iot-cloud/assessment-prep.md) · [track](https://jobs.vodafone.com/careers/applications?domain=vodafone.com) |
+| 5 | **[Vodafone Egypt](CV/applications/vodafone/discover-graduate-iot-cloud/README.md)** | [Discover Graduate Program, IoT & Cloud Solutions 2027](https://www.linkedin.com/jobs/view/4478987797) | Egypt | 12-month graduate program | IoT and M2M projects; open to 2025/2026 graduates. **Check:** for men, military service must have ended in 2024 or 2025. More business-facing than the others | [Vodafone copy](CV/applications/vodafone/discover-graduate-iot-cloud/Abdelrahman-Khalifa-CV.pdf) | **Applied 3 Nov 2026** · invited to the SOVA assessment 13 Nov · **Rejected 3 Dec 2026** · [prep](CV/applications/vodafone/discover-graduate-iot-cloud/assessment-prep.md) · [track](https://jobs.vodafone.com/careers/applications?domain=vodafone.com) |
 | 6 | **[Merck Group](CV/applications/merck/software-engineer-ii-platform/README.md)** | [Software Engineer II, Platform](https://www.linkedin.com/jobs/view/4475543187) | Cairo | Associate; asks **2–5 years** (you have about 1.3 + GSoC), a stretch | Python, Git, testing, APIs, CI/CD | [Merck copy](CV/applications/merck/software-engineer-ii-platform/Abdelrahman-Khalifa-CV.pdf) | Not started |
 
 **Checked and left out (3 Nov):**
@@ -294,13 +294,13 @@ Update these by hand.
 | Applications sent (jobs) | 28 (Canonical, Cloudflare ×2 (Network Protocols, Network Data Plane), Igalia ×2 (JS engine, Multimedia), NXP, Valeo ×4 (LIGHT, POWER SW, Integrator POWER, GIT), Collabora, MixRank, Vodafone, CrimsonLogic, Hitachi Rail ×2 (Embedded App Dev, Validation & Test), KPEK, eInfochips, Schneider Electric, Rerun, BairesDev, Sentry, Bending Spoons, Analog Devices, Revolut, Applied Intuition, talabat, IMC) |
 | Side-income applications | 3 (Mercor ×2 rejected 19 Nov; micro1 pending) |
 | Applications sent (master's / scholarships) | 0 |
-| Rejected | 9 (NXP 2 Nov, Igalia 7 Nov, Valeo 13 Nov, CrimsonLogic by 14 Nov, eInfochips/Arrow 27 Nov, Rerun 27 Nov, IMC 28 Nov, Bending Spoons 30 Nov, Sentry 1 Dec) |
-| Assessments | 2 (Vodafone SOVA, invited 13 Nov; Canonical written interview, submitted 22 Nov) |
+| Rejected | 10 (NXP 2 Nov, Igalia 7 Nov, Valeo 13 Nov, CrimsonLogic by 14 Nov, eInfochips/Arrow 27 Nov, Rerun 27 Nov, IMC 28 Nov, Bending Spoons 30 Nov, Sentry 1 Dec, Vodafone 3 Dec) |
+| Assessments | 2 (Vodafone SOVA, invited 13 Nov, rejected 3 Dec; Canonical written interview, submitted 22 Nov) |
 | Phone screens | 0 |
 | Interview loops | 0 |
 | Offers | 0 |
 | Google | GSoC Preferred Candidate since 18 Nov 2026: any Google application is flagged to recruiters |
-| Last updated | 2026-12-01 |
+| Last updated | 2026-12-03 |
 
 ---
 
