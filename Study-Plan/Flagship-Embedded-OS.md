@@ -113,6 +113,8 @@ osek-cpp/                         (pick your own name)
 Each milestone ends with a commit tag, a README update and the interview questions it prepares you for.
 
 ### M0 — Toolchain and "hello" (week 1)
+> **Start here:** [v0.1, the first finish line](Flagship-Embedded-OS-v0.1.md) covers M0 + M1 step by step, with what to read before each step.
+
 - [ ] Install the tools. On your **CachyOS** (Arch): `sudo pacman -S arm-none-eabi-gcc arm-none-eabi-newlib arm-none-eabi-gdb openocd stlink cmake ninja picocom`; Renode from its release page (or the AUR). On Ubuntu: `gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib gdb-multiarch openocd stlink-tools cmake ninja-build picocom`.
 - [ ] Build and flash Trampoline's `stm32f4discovery/blink` example once, to prove the board, debugger and toolchain work. Read how its port does the context switch (your reference, not your code).
 - [ ] Your own repo: CMake toolchain file for Cortex-M4F (`-mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard`), linker script, startup code in C++ (copy `.data`, zero `.bss`), clock to 168 MHz, LED blink, "hello" on USART2.
