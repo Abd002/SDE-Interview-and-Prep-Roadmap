@@ -24,7 +24,7 @@
 
 Each milestone below lists the **topics** it teaches, the **notes to read first**, what to **build**, how to **prove** it, and the **questions to answer out loud**. Follow the same six steps every time:
 
-1. **Read first (1–3 hours).** The repo notes listed for the milestone, plus one book chapter (§8). Don't read everything; read what this milestone needs.
+1. **Learn first (30–60 minutes).** Ask Claude for the brief: the key facts taken from the real sources (specs, the code of real projects), plus your repo notes. Books in §9 are optional, only if you want more depth.
 2. **Design on one page before coding.** Write a short design doc in `docs/`: the problem, two options, which you chose and why. This is where understanding starts.
 3. **Build the smallest version that works.** Small commits, tests from day one.
 4. **Prove it.** A test, a measurement or a failure you caused on purpose. Write down what surprised you.
