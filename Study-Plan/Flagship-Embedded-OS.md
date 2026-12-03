@@ -113,7 +113,7 @@ osek-cpp/                         (pick your own name)
 Each milestone ends with a commit tag, a README update and the interview questions it prepares you for.
 
 ### M0 — Toolchain and "hello" (week 1)
-> **Start here:** [v0.1, the first finish line](Flagship-Embedded-OS-v0.1.md) covers M0 + M1 step by step: the architecture, the design choices compared with FreeRTOS and Trampoline, and everything you need to know, taught directly (no manuals to read).
+> **Start here:** the [full build guide](Flagship-Embedded-OS-Build-Guide.md) takes you through the whole kernel. Most of it needs **no board**: you build the OSEK core in a PC simulator first, then the ARM port in the Renode emulator, then move to the real board.
 
 - [ ] Install the tools. On your **CachyOS** (Arch): `sudo pacman -S arm-none-eabi-gcc arm-none-eabi-newlib arm-none-eabi-gdb openocd stlink cmake ninja picocom`; Renode from its release page (or the AUR). On Ubuntu: `gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib gdb-multiarch openocd stlink-tools cmake ninja-build picocom`.
 - [ ] Build and flash Trampoline's `stm32f4discovery/blink` example once, to prove the board, debugger and toolchain work. Read how its port does the context switch (your reference, not your code).
