@@ -19,6 +19,7 @@
 
 | File | What it is |
 |---|---|
+| [what-canonical-looks-for.md](what-canonical-looks-for.md) | **What Canonical wants, from their own hiring video** (7 Dec 2026), mapped to your evidence, with full answers ready to say |
 | [end-to-end-guide.md](end-to-end-guide.md) | **The full plan from the written interview to the offer** (17 Nov 2026): process, your facts per question, GIA practice, Linux interview checklist, calendar |
 | [Abdelrahman-Khalifa-CV.pdf](Abdelrahman-Khalifa-CV.pdf) | **Send this one.** The tailored CV, 1 page |
 | [Abdelrahman-Khalifa-CV.tex](Abdelrahman-Khalifa-CV.tex) | LaTeX source |

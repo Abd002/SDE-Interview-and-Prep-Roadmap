@@ -398,7 +398,7 @@ Read one group per day. Each line is what you'd say if an interviewer asked "wha
 | **async / await, Future** | A Future is a value that will be ready later; `await` waits without blocking the thread. A runtime (like tokio) runs them. |
 | **Send / Sync** | Marker traits: Send = safe to move to another thread; Sync = safe to share between threads. |
 | **Arc / Mutex** | Arc = shared ownership across threads; Mutex = lock around data. `Arc<Mutex<T>>` is the common pair. |
-| **Clippy** | Rust's linter: it warns about common mistakes and style. I fixed a false positive in its `ref_as_ptr` lint. |
+| **Clippy** | Rust's linter: it warns about common mistakes and style. I fixed missed warnings in its `ref_as_ptr` lint: it was skipped in every `let`/`const`, and I made it skip only real temporaries. |
 | **Cargo** | Rust's build tool and package manager. |
 
 ### 5.6 C and C++

@@ -109,7 +109,7 @@ Part-time/remote during military service; still part-time now.
 |---|---|---|---|
 | **Zephyr RTOS:** `IP_MULTICAST_LOOP` socket option for IPv4 in `net_context` (6 networking modules, 150+ lines). His **first open-source contribution**, a "good first issue". | **Mar 2025** | Merged, commit b117036; issue #86977, PR #87167 | github.com/zephyrproject-rtos/zephyr/issues/86977 |
 | **Boa** (JavaScript engine in Rust): `JsStr::code_points()` fast path for Latin1 strings, with tests | Dec 2025 | **Merged** | boa-dev/boa #4553 |
-| **Rust Clippy:** fixed `ref_as_ptr` false positives for non-temporary references in `let`/`const` | Dec 2025 | **Merged** | rust-lang/rust-clippy #16214 |
+| **Rust Clippy:** made the `ref_as_ptr` lint fire for non-temporary references in `let`/`const`, where it had been skipped entirely, so real cases were missed (it fixed missed warnings, i.e. false negatives, not false positives; corrected 7 Dec 2026 from the code) | Dec 2025 | **Merged** | rust-lang/rust-clippy #16214 |
 | **cups-rs** (OpenPrinting) | 2026 | 9 merged: #8, #9, #16, #18–#23 | Google Summer of Code (and just before it) |
 | **libcups** (OpenPrinting, C) | 2026 | #164, #165 merged | Google Summer of Code |
 | **COSMIC** settings + daemon | 2026 | **In review** | #2182, #188 |
